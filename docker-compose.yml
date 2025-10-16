@@ -1,2 +1,14 @@
 version: '3.9'
-services: {}
+services:
+  markdown-it:
+    image: markdown-bench/markdown-it:latest
+    build: ./parsers/js/markdown-it
+    working_dir: /work
+    volumes:
+      - ./:/work:ro
+  remark:
+    image: markdown-bench/remark:latest
+    build: ./parsers/js/remark
+    working_dir: /work
+    volumes:
+      - ./:/work:ro
