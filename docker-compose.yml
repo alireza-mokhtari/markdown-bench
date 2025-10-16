@@ -24,3 +24,9 @@ services:
     working_dir: /work
     volumes:
       - ./:/work:ro
+  markdig:
+    image: markdown-bench/markdig:latest
+    build: ./parsers/dotnet/markdig
+    working_dir: /work
+    volumes:
+      - ./:/work:ro
