@@ -1,3 +1,29 @@
-| a | b |
-|---|---|
-| 1 | 2 |
+| a | b | c |
+|---:|:---:|:---|
+| 1 | 2 | three |
+| 4 | 5 | six |
+| 7 | 8 | nine |
+| 10 | 11 | twelve |
+| 13 | 14 | fifteen |
+| 16 | 17 | eighteen |
+| 19 | 20 | twenty |
+| 21 | 22 | twenty-two |
+| 23 | 24 | twenty-four |
+| 25 | 26 | twenty-six |
+| 27 | 28 | twenty-eight |
+| 29 | 30 | thirty |
+| 31 | 32 | thirty-two |
+| 33 | 34 | thirty-four |
+| 35 | 36 | thirty-six |
+| 37 | 38 | thirty-eight |
+| 39 | 40 | forty |
+| 41 | 42 | forty-two |
+| 43 | 44 | forty-four |
+| 45 | 46 | forty-six |
+| 47 | 48 | forty-eight |
+| 49 | 50 | fifty |
+| 51 | 52 | fifty-two |
+| 53 | 54 | fifty-four |
+| 55 | 56 | fifty-six |
+| 57 | 58 | fifty-eight |
+| 59 | 60 | sixty |
