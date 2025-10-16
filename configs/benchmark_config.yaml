@@ -1,0 +1,23 @@
+iterations: 5
+warmup_runs: 1
+timeout_seconds: 15
+max_retries: 1
+parallelism: auto
+random_seed: 42
+enabled_datasets: [spec, gfm, realworld, stress]
+input_glob: "datasets/**/*.md"
+output_dir: results/raw
+summary_dir: results/summaries
+charts_dir: results/charts
+incremental:
+  enabled: true
+  since: HEAD~1
+memory_sampling_ms: 10
+correctness:
+  spec_compare: true
+  normalize_html: true
+  tolerance: 0.0
+environment_capture: true
+ci:
+  iterations: 3
+  enabled_datasets: [spec, realworld]

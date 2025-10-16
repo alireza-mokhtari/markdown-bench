@@ -1,0 +1,58 @@
+parsers:
+  - id: cmark-gfm
+    language: c
+    service: cmark-gfm
+    image: markdown-bench/cmark-gfm:latest
+    command: ["/runner"]
+    version_command: ["/runner", "--version"]
+    features: [tables, strikethrough, tasklist]
+  - id: md4c
+    language: c
+    service: md4c
+    image: markdown-bench/md4c:latest
+    command: ["/runner"]
+  - id: markdown-it
+    language: js
+    service: markdown-it
+    image: markdown-bench/markdown-it:latest
+    command: ["node", "/runner.js"]
+  - id: remark
+    language: js
+    service: remark
+    image: markdown-bench/remark:latest
+    command: ["node", "/runner.js"]
+  - id: python-markdown
+    language: python
+    service: python-markdown
+    image: markdown-bench/python-markdown:latest
+    command: ["python", "/runner.py"]
+  - id: mistune
+    language: python
+    service: mistune
+    image: markdown-bench/mistune:latest
+    command: ["python", "/runner.py"]
+  - id: markdig
+    language: dotnet
+    service: markdig
+    image: markdown-bench/markdig:latest
+    command: ["/runner"]
+  - id: flexmark
+    language: java
+    service: flexmark
+    image: markdown-bench/flexmark:latest
+    command: ["java", "-jar", "/runner.jar"]
+  - id: goldmark
+    language: go
+    service: goldmark
+    image: markdown-bench/goldmark:latest
+    command: ["/runner"]
+  - id: blackfriday
+    language: go
+    service: blackfriday
+    image: markdown-bench/blackfriday:latest
+    command: ["/runner"]
+  - id: pandoc
+    language: haskell
+    service: pandoc
+    image: markdown-bench/pandoc:latest
+    command: ["/runner"]
