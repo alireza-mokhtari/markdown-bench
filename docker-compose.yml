@@ -30,3 +30,9 @@ services:
     working_dir: /work
     volumes:
       - ./:/work:ro
+  flexmark:
+    image: markdown-bench/flexmark:latest
+    build: ./parsers/java/flexmark
+    working_dir: /work
+    volumes:
+      - ./:/work:ro
