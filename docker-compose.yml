@@ -48,3 +48,21 @@ services:
     working_dir: /work
     volumes:
       - ./:/work:ro
+  cmark-gfm:
+    image: markdown-bench/cmark-gfm:latest
+    build: ./parsers/c/cmark-gfm
+    working_dir: /work
+    volumes:
+      - ./:/work:ro
+  md4c:
+    image: markdown-bench/md4c:latest
+    build: ./parsers/c/md4c
+    working_dir: /work
+    volumes:
+      - ./:/work:ro
+  pandoc:
+    image: markdown-bench/pandoc:latest
+    build: ./parsers/haskell/pandoc
+    working_dir: /work
+    volumes:
+      - ./:/work:ro
