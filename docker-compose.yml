@@ -36,3 +36,15 @@ services:
     working_dir: /work
     volumes:
       - ./:/work:ro
+  goldmark:
+    image: markdown-bench/goldmark:latest
+    build: ./parsers/go/goldmark
+    working_dir: /work
+    volumes:
+      - ./:/work:ro
+  blackfriday:
+    image: markdown-bench/blackfriday:latest
+    build: ./parsers/go/blackfriday
+    working_dir: /work
+    volumes:
+      - ./:/work:ro
