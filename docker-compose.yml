@@ -12,3 +12,15 @@ services:
     working_dir: /work
     volumes:
       - ./:/work:ro
+  mistune:
+    image: markdown-bench/mistune:latest
+    build: ./parsers/python/mistune
+    working_dir: /work
+    volumes:
+      - ./:/work:ro
+  python-markdown:
+    image: markdown-bench/python-markdown:latest
+    build: ./parsers/python/python-markdown
+    working_dir: /work
+    volumes:
+      - ./:/work:ro
