@@ -1,6 +1,22 @@
 # Contributing
 
-- Use feature branches per task (see `markdown.plan.md`).
-- Runners must read Markdown from stdin and write HTML to stdout.
-- Update `configs/` and `docker-compose.yml` when adding parsers.
-- Ensure CI passes before merging.
+## Workflow
+- Use feature branches per task (`feature/<task-name>`)
+- Keep edits focused and incremental; open PRs early
+- Ensure CI passes before merging to `main`
+
+## Adding a parser
+- Create a runner reading Markdown from stdin and writing HTML to stdout under `parsers/<lang>/<parser>/`
+- Add a Dockerfile pinning a stable toolchain
+- Add a service in `docker-compose.yml` and an entry in `configs/parsers.yaml`
+
+## Adding datasets
+- Place `.md` under `datasets/spec|gfm|realworld|stress`
+- For spec tests, include expected HTML or a generator and note licensing
+- For real-world, prefer MIT/Apache/BSD; document source in `datasets/realworld/sources.csv`
+
+## Local run
+```
+make build-images && make bench
+```
+Artifacts in `results/`.
