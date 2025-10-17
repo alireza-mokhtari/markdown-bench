@@ -4,7 +4,7 @@ timeout_seconds: 15
 max_retries: 1
 parallelism: auto
 random_seed: 42
-enabled_datasets: [spec, gfm, realworld, stress]
+enabled_datasets: [gfm, realworld, stress]
 input_glob: "datasets/**/*.md"
 output_dir: results/raw
 summary_dir: results/summaries
