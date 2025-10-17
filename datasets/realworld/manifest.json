@@ -1,0 +1,83 @@
+[
+  {
+    "name": "kubernetes",
+    "file": "datasets/realworld/fetched/kubernetes_README.md",
+    "license": "Apache-2.0",
+    "url": "https://raw.githubusercontent.com/kubernetes/kubernetes/master/README.md",
+    "size": 4387,
+    "sha256": "ca72a02de7afff935feb2beb5c670b758617eac433a8473703ed151f9641bb62",
+    "fetched_at": "2025-10-17T03:07:17Z"
+  },
+  {
+    "name": "react",
+    "file": "datasets/realworld/fetched/react_README.md",
+    "license": "MIT",
+    "url": "https://raw.githubusercontent.com/facebook/react/main/README.md",
+    "size": 5317,
+    "sha256": "4d20edc8d043718c1459dd5d5e25777a282cc09092ecab0f9cc7559f0eac9842",
+    "fetched_at": "2025-10-17T03:07:17Z"
+  },
+  {
+    "name": "numpy",
+    "file": "datasets/realworld/fetched/numpy_README.md",
+    "license": "BSD-3-Clause",
+    "url": "https://raw.githubusercontent.com/numpy/numpy/main/README.md",
+    "size": 4205,
+    "sha256": "a3740b3f484e67aa94c0ba3e2c03c91c458b96132d40c46dc0e3b5882df1500d",
+    "fetched_at": "2025-10-17T03:07:17Z"
+  },
+  {
+    "name": "tensorflow",
+    "file": "datasets/realworld/fetched/tensorflow_README.md",
+    "license": "Apache-2.0",
+    "url": "https://raw.githubusercontent.com/tensorflow/tensorflow/master/README.md",
+    "size": 11901,
+    "sha256": "5e25db9f7d2a733880923a155bd2944dd783362d76a84ffe6dd05864d9641257",
+    "fetched_at": "2025-10-17T03:07:17Z"
+  },
+  {
+    "name": "rust",
+    "file": "datasets/realworld/fetched/rust_README.md",
+    "license": "Apache-2.0 OR MIT",
+    "url": "https://raw.githubusercontent.com/rust-lang/rust/master/README.md",
+    "size": 3147,
+    "sha256": "c95aef55a68564b0cb4cf1fe9e23161ba039a7ae37dae3cf209d01189e6263b7",
+    "fetched_at": "2025-10-17T03:07:17Z"
+  },
+  {
+    "name": "pytorch",
+    "file": "datasets/realworld/fetched/pytorch_README.md",
+    "license": "BSD-3-Clause",
+    "url": "https://raw.githubusercontent.com/pytorch/pytorch/main/README.md",
+    "size": 27216,
+    "sha256": "03e4476e93ce8712f101c473442bf08a91ba25e22fbf07c9814c467b71d5d218",
+    "fetched_at": "2025-10-17T03:07:18Z"
+  },
+  {
+    "name": "gatsby",
+    "file": "datasets/realworld/fetched/gatsby_README.md",
+    "license": "MIT",
+    "url": "https://raw.githubusercontent.com/gatsbyjs/gatsby/master/README.md",
+    "size": 9525,
+    "sha256": "a1b0bca1ff3f5efc31fe24a6e53c45889a0d2d227ad0aa388401a887e38912cd",
+    "fetched_at": "2025-10-17T03:07:18Z"
+  },
+  {
+    "name": "angular",
+    "file": "datasets/realworld/fetched/angular_README.md",
+    "license": "MIT",
+    "url": "https://raw.githubusercontent.com/angular/angular/main/README.md",
+    "size": 4660,
+    "sha256": "0c641760308874442c9d4744dcdf59c6b18d42acf2bfd22cf8a86ac35ebbc92e",
+    "fetched_at": "2025-10-17T03:07:18Z"
+  },
+  {
+    "name": "vue",
+    "file": "datasets/realworld/fetched/vue_README.md",
+    "license": "MIT",
+    "url": "https://raw.githubusercontent.com/vuejs/core/main/README.md",
+    "size": 2503,
+    "sha256": "1d5dafa2ce55682c88a7d0bd1dc99c1b3551fe3268cb7b7521ec6dc88a227c1a",
+    "fetched_at": "2025-10-17T03:07:18Z"
+  }
+]
