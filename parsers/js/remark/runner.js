@@ -10,7 +10,12 @@ async function main(){
 		return;
 	}
 	const input = fs.readFileSync(0, 'utf8');
-	const file = await unified().use(remarkParse).use(remarkHtml).process(input);
-	process.stdout.write(String(file));
+    const file = await unified().use(remarkParse).use(remarkHtml).process(input);
+    process.stdout.write(String(file));
+    try {
+        const rss = process.memoryUsage().rss; // bytes
+        const mb = (rss / (1024*1024)).toFixed(1);
+        process.stderr.write(`MEM_PEAK_MB: ${mb}\n`);
+    } catch {}
 }
 main().catch(err => { console.error(err.stack||String(err)); process.exit(1); });

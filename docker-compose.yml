@@ -1,4 +1,3 @@
-version: '3.9'
 services:
   markdown-it:
     image: markdown-bench/markdown-it:latest

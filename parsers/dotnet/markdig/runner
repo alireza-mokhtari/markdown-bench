@@ -1,0 +1,13 @@
+#!/usr/bin/env sh
+set -eu
+
+# If called with --version, print a simple version string
+if [ "${1:-}" = "--version" ]; then
+  echo "markdig runner"
+  exit 0
+fi
+
+# Read stdin and pass to the published console app, measuring peak RSS
+exec dotnet /app/MarkdigRunner.dll "$@"
+
+

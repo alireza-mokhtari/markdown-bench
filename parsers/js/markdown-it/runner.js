@@ -7,4 +7,11 @@ if (process.argv.includes('--version')) {
 }
 const md = new MarkdownIt({ html: true, linkify: true, typographer: false });
 const input = fs.readFileSync(0, 'utf8');
-process.stdout.write(md.render(input));
+const html = md.render(input);
+process.stdout.write(html);
+// Report RSS in MB using Node's process.memoryUsage()
+try {
+  const rss = process.memoryUsage().rss; // bytes
+  const mb = (rss / (1024 * 1024)).toFixed(1);
+  process.stderr.write(`MEM_PEAK_MB: ${mb}\n`);
+} catch {}

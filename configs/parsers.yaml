@@ -21,11 +21,6 @@ parsers:
     service: remark
     image: markdown-bench/remark:latest
     command: ["node", "/runner.js"]
-  - id: python-markdown
-    language: python
-    service: python-markdown
-    image: markdown-bench/python-markdown:latest
-    command: ["python", "/runner.py"]
   - id: mistune
     language: python
     service: mistune
